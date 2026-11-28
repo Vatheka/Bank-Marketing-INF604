@@ -1,0 +1,12 @@
+.ipynb_checkpoints/
+__pycache__/
+.venv/
+
+# Earlier worksheet and different source files retained locally
+Bank_Marketing_Worksheet.ipynb
+train.csv
+test.csv
+build_notebook.py
+bank-additional-names.txt
+Bank_Marketing_Final_Report.docx
+Final_project_template.docx
