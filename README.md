@@ -7,6 +7,7 @@ This project explores a Portuguese bank's term-deposit marketing data and compar
 ## Files
 
 - `Bank_Marketing_INF604.ipynb` — analysis and results
+- `make_figures.py` — recreates the figures used in the report (run `python make_figures.py`)
 - `bank-additional-full.csv` — dataset (41,188 records)
 - `requirements.txt` — Python packages needed to run the notebook
 
